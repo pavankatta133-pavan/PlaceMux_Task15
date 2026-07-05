@@ -1,0 +1,35 @@
+{
+    "cluster_0": {
+        "name": "Needs Support",
+        "size": 5,
+        "avg_python": 46.0,
+        "avg_sql": 48.0,
+        "avg_comm": 56.0,
+        "avg_ps": 49.0,
+        "placement_rate": 0.0,
+        "silhouette": 0.48469430743841696,
+        "recommendation": "Intensive bootcamp program"
+    },
+    "cluster_1": {
+        "name": "Star Performers",
+        "size": 2,
+        "avg_python": 92.5,
+        "avg_sql": 87.5,
+        "avg_comm": 89.5,
+        "avg_ps": 93.0,
+        "placement_rate": 1.0,
+        "silhouette": 0.48469430743841696,
+        "recommendation": "Fast-track to top company interviews"
+    },
+    "cluster_2": {
+        "name": "Rising Talents",
+        "size": 3,
+        "avg_python": 76.66666666666667,
+        "avg_sql": 71.66666666666667,
+        "avg_comm": 72.33333333333333,
+        "avg_ps": 71.0,
+        "placement_rate": 1.0,
+        "silhouette": 0.48469430743841696,
+        "recommendation": "Targeted skill gap training"
+    }
+}
